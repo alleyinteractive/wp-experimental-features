@@ -10,7 +10,7 @@
  * Author URI:  https://alley.com
  * Requires at least: 6.5
  * Requires PHP: 8.3
- * Tested up to: 7.1
+ * Tested up to: 7.2
  *
  * @package Experimental_Features
  */
